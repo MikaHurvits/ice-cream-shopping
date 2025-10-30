@@ -1,0 +1,224 @@
+/* General styling */
+.app-container {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 100%;
+    background-color: #ffefef; 
+}
+
+/* Body styling */
+body {
+    font-family: "Open Sans", Sans-serif;
+    background-color: #f0ebe3; 
+    margin: 0;
+    padding: 0;
+    color: #6b3e26;
+}
+
+/* Loading page styling */
+.loading-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-size: 24px;
+    font-weight: bold;
+    color: #b5966b;
+    /* color: #6b3e26 */
+}
+
+/* Products page styling */
+.products-page {
+    flex-grow: 1;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: margin-right 0.3s ease;
+}
+
+.products-page.sidebar-open {
+    margin-right: 250px; /* Move to the side when sidebar is open */
+}
+
+/* Grid styling */
+.products-grid {
+    width: 60%;
+    max-width: 1200px;
+    margin: 2 auto;
+    box-sizing: border-box;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+    margin-top: 20px;
+}
+
+/* Media query for smaller screens */
+@media (max-width: 768px) {
+    .products-grid {
+        width: 90%;
+    }
+}
+
+@media (max-width: 480px) {
+    .products-grid {
+        width: 90%;
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Product card styling */
+.product-card {
+    background-color: #f0ebe3; /* Soft yellow for ice-cream theme */
+    border: 3px solid #b5966b; /* Warm brown border */
+    border-radius: 15px;
+    box-shadow: 8px 2px 5px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 10px;
+    transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.product-card h1 {
+    font-size: 16px;
+    /* color: #b5966b; */
+    color: #6b3e26;
+    margin-bottom: 15px;
+    margin-top: 10px;
+}
+
+.product-card p {
+    margin: 0;
+    color: #333;
+}
+
+/* In-stock and out-of-stock styling */
+.product-card.in-stock {
+    border: 7px solid #c1cfa1; /* Dark green for in-stock */
+}
+
+.product-card.out-of-stock {
+    border: 3px solid #ca8787; /* Dark red for out-of-stock */
+}
+
+/* Flavors list styling */
+.flavors-list {
+    list-style-type: none;
+    margin: 10px 0;
+    padding: 0;
+}
+
+.flavors-list li {
+    font-size: 14px;
+    color: #b5966b; /* Warm brown */
+}
+
+/* Button styles */
+button {
+    margin-top: 10px;
+    padding: 10px 15px;
+    background-color: #f8f6ee; /* Soft yellow */
+    color: #b5966b; /* Warm brown */
+    border: 2px solid #b5966b;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: all 0.3s ease;
+    /* width: 100%; */
+}
+
+button:hover {
+    background-color: #b5966b; /* Warm brown */
+    color: #ffffff;
+}
+
+/* Pagination styles */
+.pagination {
+    bottom: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 35px;
+    gap: 10px;
+}
+
+.pagination button {
+    background-color: #feffde; /* Soft yellow */
+    color: #b5966b; /* Warm brown */
+    border: 2px solid #b5966b;
+    padding: 10px 15px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: bold;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.pagination button:hover {
+    background-color: #b5966b; /* Warm brown */
+    color: #ffffff;
+}
+
+.pagination button.active {
+    background-color: #b5966b; /* Warm brown */
+    color: #ffffff;
+    border: 2px solid #b5966b;
+}
+
+.pagination button:disabled {
+    background-color: #ccc;
+    color: #666;
+    cursor: not-allowed;
+    border: 2px solid #ccc;
+}
+
+
+/* Flavors pop-up container */
+.flavors-popup {
+  position: absolute;
+  top: 60%; /* Center vertically */
+  left: 50%; /* Center horizontally */
+  transform: translate(-80%, -10%); /* Adjust for centering */
+  background-color: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  padding: 10px 15px;
+  z-index: 10;
+  width: 200px;
+  text-align: left;
+}
+
+/* Title for the flavors pop-up */
+.flavors-popup h3 {
+  font-size: 12px;
+  margin: 0 0 8px;
+  color: #333;
+  font-weight: bold;
+}
+
+/* Flavors list inside the pop-up */
+.flavors-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.flavors-list li {
+  font-size: 12px;
+  color: #555;
+  margin-bottom: 5px;
+}
+
+/* Add hover effect for better visibility */
+.flavors-popup:hover {
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}

@@ -1,0 +1,64 @@
+/* CreateIngredient.css */
+.create-ingredient-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh; /* Full viewport height */
+    background-color: #f5f5f5; /* Light grey background */
+    margin: 0 auto;
+  }
+  
+  .create-ingredient-page form {
+    background: #ffffff; /* White background */
+    padding: 20px 30px;
+    border-radius: 8px; /* Rounded corners */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+    width: 400px; /* Fixed width */
+    text-align: center; /* Center text */
+  }
+  
+  .create-ingredient-page h2 {
+    margin-bottom: 20px;
+    font-size: 1.5rem;
+    color: #333; /* Dark text color */
+  }
+  
+  .create-ingredient-page label {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 1rem;
+    color: #666; /* Grey label color */
+  }
+  
+  .create-ingredient-page input[type="text"] {
+    width: 100%; /* Full width */
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc; /* Light grey border */
+    border-radius: 5px; /* Rounded corners */
+    font-size: 1rem;
+    outline: none;
+    box-sizing: border-box; /* Prevent padding overflow */
+  }
+  
+  .create-ingredient-page input[type="text"]:focus {
+    border-color: #00a885; /* Green focus border */
+    box-shadow: 0 0 3px rgba(0, 168, 133, 0.5); /* Focus shadow */
+  }
+  
+  .create-ingredient-page button {
+    width: 100%; /* Full width */
+    padding: 10px;
+    background-color: #00a885; /* Green background */
+    color: #fff; /* White text */
+    border: none;
+    border-radius: 5px; /* Rounded corners */
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  .create-ingredient-page button:hover {
+    background-color: #007f67; /* Darker green on hover */
+  }
+  

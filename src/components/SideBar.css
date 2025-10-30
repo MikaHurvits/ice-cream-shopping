@@ -1,0 +1,49 @@
+.sidebar {
+  position: fixed;
+  top: 0;
+  right: -250px;
+  width: 250px;
+  height: 100%;
+  background-color: white;
+  transition: left 0.3s ease;
+  z-index: 1000;
+
+}
+
+.sidebar.open {
+  right: 0;
+}
+
+.sidebar .close-btn {
+  background: none;
+  border: none;
+  color: #0fa76f;
+  font-size: 24px;
+  cursor: pointer;
+  margin: 10px;
+}
+
+.sidebar nav ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+.sidebar nav ul li {
+  padding: 10px;
+  border-top: 1px solid #ccc;
+  font-size: x-small;
+}
+
+.sidebar nav ul li:hover{
+  background-color: #ccc;
+}
+
+.sidebar nav ul li a {
+  color: rgb(55, 166, 123);
+  text-decoration: none;
+}
+
+.sidebar nav ul li a:hover {
+  text-decoration: underline;
+
+}
